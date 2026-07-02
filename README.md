@@ -106,13 +106,13 @@ Contains institute contact information and a contact form.
 
 Add your GitHub repository link here:
 
-https://github.com/your-username/Educational-Website
+https://github.com/manojnaparimi99-ui/Educational-Website
 
 ### Netlify Live Website
 
 Add your Netlify website link here:
 
-https://your-website.netlify.app
+https://abc-educational-institute.netlify.app/
 
 ---
 
