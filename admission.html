@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admission - ABC Educational Institute</title>
+
+<meta name="description" content="Apply for admission to ABC Educational Institute.">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h2>ABC Educational Institute</h2>
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="admission.html" class="active">Admission</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section>
+
+<h1 style="text-align:center;color:#003366;">Admission Form</h1>
+
+<p style="text-align:center;max-width:700px;margin:20px auto;">
+Fill in the form below to apply for admission to ABC Educational Institute.
+</p>
+
+<form onsubmit="return validateAdmissionForm();">
+
+<label>Student Name</label>
+<input type="text" id="student" placeholder="Enter your full name">
+
+<label>Email Address</label>
+<input type="email" id="admissionEmail" placeholder="Enter your email">
+
+<label>Phone Number</label>
+<input type="text" id="admissionPhone" placeholder="Enter your 10-digit phone number">
+
+<label>Select Course</label>
+
+<select id="course">
+<option value="">-- Select Course --</option>
+<option>B.Tech</option>
+<option>BCA</option>
+<option>BBA</option>
+<option>MBA</option>
+<option>MCA</option>
+<option>Data Science</option>
+<option>Artificial Intelligence</option>
+<option>Cyber Security</option>
+</select>
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Address</label>
+<textarea rows="4" placeholder="Enter your address"></textarea>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 ABC Educational Institute | All Rights Reserved
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
